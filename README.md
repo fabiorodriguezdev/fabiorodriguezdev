@@ -42,6 +42,7 @@ I'm using personal projects to explore modern iOS development, experiment with a
 ### 🤝 Connect
 
 [LinkedIn](https://www.linkedin.com/in/fabio-rodr%C3%ADguez-mart%C3%ADnez-031246229/)
+[Email](fabio.rodriguez.dev@gmail.com)
 
 ---
 
